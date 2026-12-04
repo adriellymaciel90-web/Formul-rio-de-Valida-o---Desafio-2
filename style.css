@@ -1,0 +1,175 @@
+/* Configurações Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f7e6d7; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Container Principal dividindo a tela em Esquerda (Form) e Direita (Azul) */
+.container-principal {
+    display: flex;
+    width: 100%;
+    max-width: 1000px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* --- LADO ESQUERDO (Formulário) --- */
+.lado-formulario {
+    flex: 1;
+    padding: 40px;
+    background-color: #ffffff;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+.lado-formulario h1 {
+    font-size: 24px;
+    font-weight: bold;
+    color: #111;
+    margin-bottom: 8px;
+}
+
+.subtitulo {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.lado-formulario h2 {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.grupo-campo {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+}
+
+.grupo-campo label {
+    font-size: 12px;
+    color: #444;
+    margin-bottom: 6px;
+}
+
+.grupo-campo input, 
+.grupo-campo select {
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+}
+
+.grupo-campo input:focus, 
+.grupo-campo select:focus {
+    border-color: #ff5722; /* Destaque ao clicar */
+}
+
+/* Container que coloca os botões um do lado do outro */
+.botoes-container {
+    display: flex;
+    gap: 15px; /* Espaço entre os dois botões */
+    margin-top: 20px; /* Um respiro em relação ao campo acima */
+}
+
+/* Estilo base dos botões de enfeite */
+.btn-enfeite {
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: default; /* Mantém o cursor padrão, indicando que é enfeite */
+    user-select: none;
+    text-align: center;
+    transition: background-color 0.3s ease; /* Cria uma transição suave na cor */
+}
+
+/* Estilo do botão de Cancelar */
+.btn-cancelar {
+    background-color: #eb8525;
+    color: #ffffff;
+    border: 1px solid #d85b1d;
+}
+
+/* Efeito ao passar o mouse no botão Cancelar */
+.btn-cancelar:hover {
+    background-color: #d85b1d; /* Fica um pouco mais escuro ao passar o mouse */
+}
+
+/* Estilo do botão de Realizar Inscrição */
+.btn-inscricao {
+    background-color: #eb8525;
+    color: #ffffff;
+    border: 1px solid transparent;
+}
+
+/* Efeito ao passar o mouse no botão Realizar Inscrição */
+.btn-inscricao:hover {
+    background-color: #d85b1d; 
+}
+
+/* Estilo do aviso de erro */
+.mensagem-erro {
+    font-size: 11px;
+    color: #d32f2f;
+    margin-top: 4px;
+    display: none; /* Só aparece quando o JavaScript ativar */
+}
+
+/* --- LADO DIREITO (Painel Azul) --- */
+.lado-painel-azul {
+    flex: 1;
+    background-color: #1a36bc; /* Azul forte característico do Figma */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.conteudo-painel {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.ilustracao {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+}
+
+.rodape-logo {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* === ADICIONE ESTA PARTE NO FINAL PARA CELULAR === */
+@media (max-width: 768px) {
+  img {
+    width: 90%; 
+    height: auto;
+    display: block;    
+    margin: 0 auto;   
+  
+  }
+}
